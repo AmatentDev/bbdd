@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^git add -A && git commit -m \"Aclareix que és necessari fer login en Supabase amb credencials de GitHub\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
